@@ -1,0 +1,97 @@
+[
+  {
+    "id": "DLV1029",
+    "status": "Awaiting",
+    "location": "South Bronx, New York",
+    "company": "TNA Groups",
+    "weight": "1,200 kg",
+    "date": "12 Sep, 2025",
+    "client": "TNA Groups",
+    "category": "Electronics",
+    "eta": "12 Sep, 2025",
+    "driver": "James Peterson",
+    "truck": "Freightliner Cascadia 2020",
+    "miles": "420 Miles",
+    "deliveryAddress": [
+      "123 Maple Street, Brooklyn",
+      "456 Oak Avenue, South Bronx"
+    ],
+    "coordinates": [40.8166, -73.9166]
+  },
+  {
+    "id": "AFW1311",
+    "status": "In Transit",
+    "location": "Queens, New York",
+    "company": "Gravitas LLC",
+    "weight": "490 kg",
+    "date": "17 Sep, 2025",
+    "client": "Gravitas LLC",
+    "category": "Furniture",
+    "eta": "17 Sep, 2025",
+    "driver": "Sarah Miller",
+    "truck": "Volvo VNL 860",
+    "miles": "310 Miles",
+    "deliveryAddress": [
+      "789 Pine Street, Queens",
+      "101 Birch Road, Manhattan"
+    ],
+    "coordinates": [40.7282, -73.7949]
+  },
+  {
+    "id": "BMR2045",
+    "status": "Delivered",
+    "location": "Brooklyn, New York",
+    "company": "Logistics Co.",
+    "weight": "3,000 kg",
+    "date": "10 Sep, 2025",
+    "client": "Logistics Co.",
+    "category": "Industrial",
+    "eta": "10 Sep, 2025",
+    "driver": "Robert Brown",
+    "truck": "Kenworth T680",
+    "miles": "150 Miles",
+    "deliveryAddress": [
+      "202 Elm Street, Brooklyn",
+      "303 Cedar Lane, Staten Island"
+    ],
+    "coordinates": [40.6782, -73.9442]
+  },
+  {
+    "id": "PLX3034",
+    "status": "In Transit",
+    "location": "Manhattan, New York",
+    "company": "Freight Solutions",
+    "weight": "490 kg",
+    "date": "20 Sep, 2025",
+    "client": "Freight Solutions",
+    "category": "Apparel",
+    "eta": "20 Sep, 2025",
+    "driver": "Linda Wilson",
+    "truck": "Peterbilt 579",
+    "miles": "500 Miles",
+    "deliveryAddress": [
+      "404 Walnut Way, Manhattan",
+      "505 Cherry Circle, Bronx"
+    ],
+    "coordinates": [40.7831, -73.9712]
+  },
+  {
+    "id": "ZPT4876",
+    "status": "In Transit",
+    "location": "Staten Island, New York",
+    "company": "Cargo Connect",
+    "weight": "850 kg",
+    "date": "25 Sep, 2025",
+    "client": "Cargo Connect",
+    "category": "Medical",
+    "eta": "25 Sep, 2025",
+    "driver": "Michael Chen",
+    "truck": "Mack Anthem",
+    "miles": "280 Miles",
+    "deliveryAddress": [
+      "606 Spruce St, Staten Island",
+      "707 Ash Ave, Brooklyn"
+    ],
+    "coordinates": [40.5795, -74.1502]
+  }
+]

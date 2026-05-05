@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000000;
+  color: white;
+  font-family: 'Outfit', sans-serif;
+  height: 100vh;
+  overflow: hidden; /* Prevent global scroll */
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #444;
+}
+
+/* Map specific overrides */
+/* Leaflet global overrides */
+.leaflet-container {
+  background: #0a0a0a !important;
+}
+
+.order-card-selected {
+  border: 1px solid #E91E63 !important;
+  background-color: rgba(233, 30, 99, 0.05) !important;
+}
+
+@media (max-width: 900px) {
+  body {
+    overflow: auto;
+  }
+}
